@@ -15,7 +15,7 @@ pip install -r requirements.txt
 ### Step 4: Configure MySQL database
 Create a database named bookstore_db and use the following settings:
 
-DATABASES = {
+# DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'bookstore_db',
